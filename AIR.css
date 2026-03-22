@@ -1,0 +1,940 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans&display=swap'); 
+body {
+  background-position: 0px 0px,0px 0px,0px 0px,0px 0px,0px 0px; background-image: repeating-linear-gradient(315deg, #00FFFF2E 92%, #073AFF00 100%),repeating-radial-gradient(75% 75% at 238% 218%, #00FFFF12 30%, #073AFF14 39%),radial-gradient(99% 99% at 123% 55%, #00FF7300 1%, #000000FF 15%, #1C0394FF 55%, #0B4816FF 98%),radial-gradient(99% 99% at 21% 78%, #7B00FFFF 0%, #073AFF00 100%),radial-gradient(160% 154% at 711px -303px, #2000FFFF 0%, #073AFFFF 100%);
+   height: 100%;
+   
+   height: 100%;
+    font-family: 'Your Google Font Name', sans-serif;
+   
+}
+header {
+    position: relative;
+    background-color: black;
+    height: 75vh;
+    min-height: 25rem;
+    width: 100%;
+    overflow: hidden;
+  }
+  .airh1{
+    color: rgba(112, 168, 116, 0.80);
+  }
+  .pintro{
+    color: rgba(254, 255, 254, 0.8);
+  }
+  header video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: 0;
+    -ms-transform: translateX(-50%) translateY(-50%);
+    -moz-transform: translateX(-50%) translateY(-50%);
+    -webkit-transform: translateX(-50%) translateY(-50%);
+    transform: translateX(-50%) translateY(-50%);
+  }
+  
+  header .container {
+    position: relative;
+    z-index: 2;
+  }
+  
+  header .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    opacity: 0.5;
+    z-index: 1;
+  }
+  
+  /* Media Query for devices withi coarse pointers and no hover functionality */
+  
+  /* This will use a fallback image instead of a video for devices that commonly do not support the HTML5 video element */
+  
+  @media (pointer: coarse) and (hover: none) {
+    header {
+      background: url('https://source.unsplash.com/XT5OInaElMw/1600x900') black no-repeat center center scroll;
+    }
+  
+    header video {
+      display: none;
+    }
+  }
+ .what{
+    margin-top: 40px;
+    
+ }
+ 
+ .introh1{
+    margin-left: 360px;
+    font-size: 40px;
+    margin-top: 25px;
+ }
+ .define{
+    width: 80%;
+    margin-top: 100px;
+   
+    margin-left: 150px;
+ }
+ 
+ 
+ .img1{
+    margin-top: 20px;
+    height: 330px;
+    width: 100%;
+    margin-right: 700px;
+    border-radius: 20px;
+ }
+   
+ 
+ .defp1{
+    margin-left: 90px;
+    font-size: 18px;
+    color: rgba(255, 255, 255,0.90);
+    font-weight: 550;
+ }
+ .types{
+    margin-top: 59px;
+ }
+ .typeh2{
+    text-align: center;
+    margin-left: 0px;
+    font-size: 30px;
+    color: rgb(19, 18, 18);
+    font-weight: 750;
+
+ }
+.twotypes{
+  margin-top: 30px;
+  
+}
+.type1{
+  font-size: 18px;
+    color: #11e434;
+    font-weight: 550;
+    margin-left:120px ;
+}
+.span{
+  padding: 10px;
+}
+.type2{
+  font-size: 18px;
+    color: #11e434;
+    font-weight: 550;
+    text-align: right;
+    margin-right: 200px;
+}
+
+
+.typesExplanation{
+ margin-top: 30px;
+}
+.typexp1{
+  font-size: 18px;
+    color: rgba(255, 255, 255,0.90);
+    font-weight: 550;
+    margin-left:100px ;
+}
+.typexp2{
+  font-size: 18px;
+    color: rgba(255, 255, 255,0.90);
+    font-weight: 550;
+    text-align: left;
+    margin-left: 80px;
+}
+.line15{
+  border-right-style: solid;
+  height: 350px;
+  border-color: #11e434;
+ 
+}
+.causes{
+  margin-top: 59px;
+}
+.causesh2{
+  text-align: center;
+    margin-left: 0px;
+    font-size: 30px;
+    color: rgb(19, 18, 18);
+    font-weight: 750;
+}
+.cause1{
+  margin-top: 30px;
+  text-align: left;
+    margin-left: 0px;
+    font-size: 25px;
+    color: rgb(19, 18, 18);
+    font-weight: 750;
+}
+ .cause1ep{
+  margin-top: 25px;
+ }
+ .cause1p{
+  text-align: left;
+  font-size: 18px;
+  color: rgba(255, 255, 255,0.90);
+  font-weight: 500;
+  margin-left: 40px;
+ }
+ .span1{
+  padding: 5px;
+  color: #11e434;
+  font-weight: 700;
+  font-size: 21px;
+ }
+ .causeimg1{
+  height: 200px;
+    width: 80%;
+    border-radius: 20px;
+    margin-left: 100px;
+ }
+ .causesep2{
+  margin-top: 40px;
+ }
+ .causesep3{
+  margin-top: 40px;
+ }
+ .causesep4{
+  margin-top: 40px;
+ }
+ .causeimg4{
+  height: 250px;
+    width: 80%;
+    border-radius: 20px;
+    margin-left: 100px;
+ }
+ .causesep5{
+  margin-top: 40px;
+ }
+ .causesep6{
+  margin-top: 40px;
+ }
+ .causesep7{
+  margin-top: 40px;
+ }
+ .causesep8{
+  margin-top: 40px;
+ }
+ .help{
+  margin-top: 35px;
+  margin-left: 500px;
+  width: 30%;
+  border-width: 50px;
+  color: black;
+  
+ }
+ .intropara5{
+  margin-top: 20px;
+  width: 80%;
+  margin-left: 100px;
+  text-align: center;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  
+}
+.imagestag{
+  margin-left: 250px;
+  
+}
+.imagestag1{
+  margin-left: 40px;
+  
+}
+.banner{
+  margin-top: 200px;
+
+  
+}
+
+.effecth1{
+  color: rgba(87, 233, 243, 0.8);
+ font-weight: 650;
+  margin-left: 290px;
+}
+.line{
+  margin-top: 10px;
+}
+.horizantle-line{
+  background-color: rgb(0, 235, 0);
+  height: 4px;
+  margin-left:400px;
+ 
+  border-radius: 20px;
+}
+.intropara{
+  margin-top: 80px;
+  width: 80%;
+  margin-left: 90px;
+  text-align: justify;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  
+}
+.intropara1{
+  margin-top: 50px;
+  width: 80%;
+  margin-left: 280px;
+  text-align: justify;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  
+}
+.line1{
+  margin-top: 10px;
+}
+.horizantle-line1{
+  background-color:rgba(87, 233, 243, 0.8);
+  height: 3px;
+  margin-left:380px;
+ 
+  border-radius: 20px;
+}
+.banner1{
+  margin-top: 50px;
+
+  
+}
+
+.effect1h1{
+  color: rgb(0, 235, 0);
+ font-weight: 630;
+  
+  text-align: center;
+}
+.heading{
+  margin-top: 20px;
+}
+.headinghealth{
+  text-align: left;
+  color: rgba(87, 233, 243, 0.8);
+  font-weight: 500;
+}
+.define{
+  margin-top: 20px;
+}
+.definehealth{
+ margin-top: 60px;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  margin-left: 10px;
+  text-align: left;
+}
+.lungimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.heading1{
+  margin-top: 80px;
+}
+.headinghealth1{
+  text-align: right;
+  color: rgb(0, 235, 0);
+  font-weight: 500;
+  margin-right: 70px;
+}
+.define1{
+  margin-top: 20px;
+}
+.definehealth1{
+  margin-top: 60px;
+   font-size: 18px;
+   color: rgba(254, 255, 254, 0.8);
+   margin-right: 10px;
+   text-align: right;
+}
+.heartimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.heading2{
+  margin-top: 80px;
+}
+.headinghealth2{
+  text-align: left;
+  color: rgba(87, 233, 243, 0.8);
+  font-weight: 500;
+}
+.define2{
+  margin-top: 20px;
+}
+.definehealth2{
+ margin-top: 60px;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  margin-left: 10px;
+  text-align: left;
+}
+.cancerimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.line2{
+  margin-top: 80px;
+}
+.horizantle-line2{
+  background-color: rgb(0, 235, 0);
+  height: 4px;
+  margin-left:300px;
+ 
+  border-radius: 20px;
+}
+.banner2{
+  margin-top: 70px;
+}
+.effect2h1{
+  color: rgba(87, 233, 243, 0.8);
+ font-weight: 630;
+  
+  text-align: center;
+}
+.headingenv{
+  margin-top: 80px;
+}
+.enveffect{
+  text-align: left;
+  color: rgb(0, 235, 0);
+  font-weight: 500;
+  
+}
+.defineenv{
+  margin-top: 20px;
+}
+.defineenvhealth{
+ margin-top: 60px;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  margin-left: 10px;
+  text-align: left;
+}
+.ecoimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.headingenv1{
+  margin-top: 80px;
+}
+.enveffect1{
+  text-align: right;
+  color: rgba(87, 233, 243, 0.8);
+  font-weight: 500;
+  margin-right: 70px;
+  
+}
+.defineenv1{
+  margin-top: 20px;
+}
+.defineenvhealth1{
+  margin-top: 60px;
+   font-size: 18px;
+   color: rgba(254, 255, 254, 0.8);
+   margin-right: 10px;
+   text-align: right;
+}
+.bioimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.line3{
+  margin-top: 80px;
+}
+.horizantle-line3{
+  background-color: rgb(0, 235, 0);
+  height: 4px;
+  margin-left:300px;
+ 
+  border-radius: 20px;
+}
+.banner3{
+  margin-top: 50px;
+}
+.effect3h1{
+  color: rgba(87, 233, 243, 0.8);
+ font-weight: 630;
+  text-align: center;
+}
+.headingcli{
+  margin-top: 80px;
+}
+.clieffect{
+  text-align: left;
+  color: rgb(0, 235, 0);
+  font-weight: 500;
+  
+}
+.definecli{
+  margin-top: 20px;
+}
+.defineclihealth{
+ margin-top: 60px;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  margin-left: 10px;
+  text-align: left;
+}
+.ggeimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.headingcli1{
+  margin-top: 80px;
+}
+.clieffect1{
+  text-align: right;
+  color: rgba(87, 233, 243, 0.8);
+  font-weight: 500;
+  margin-right: 70px;
+  
+}
+.definecli1{
+  margin-top: 20px;
+}
+.defineclihealth1{
+  margin-top: 60px;
+   font-size: 18px;
+   color: rgba(254, 255, 254, 0.8);
+   margin-right: 10px;
+   text-align: right;
+}
+.wweimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.line4{
+  margin-top: 80px;
+}
+.horizantle-line4{
+  background-color: rgb(0, 235, 0);
+  height: 4px;
+  margin-left:300px;
+  border-radius: 20px;
+}
+.banner4{
+  margin-top: 50px;
+}
+.effect4h1{
+  color: rgba(87, 233, 243, 0.8);
+ font-weight: 630;
+  text-align: center;
+}
+.headingvis{
+  margin-top: 80px;
+}
+.viseffect{
+  text-align: left;
+  color: rgb(0, 235, 0);
+  font-weight: 500;
+  
+}
+.definevis{
+  margin-top: 20px;
+}
+.definevishealth{
+ margin-top: 60px;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  margin-left: 10px;
+  text-align: left;
+}
+.hsfimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.line5{
+  margin-top: 80px;
+}
+.horizantle-line5{
+  background-color:rgba(87, 233, 243, 0.8);
+  height: 4px;
+  margin-left:300px;
+  border-radius: 20px;
+}
+.banner5{
+  margin-top: 50px;
+}
+.effect5h1{
+  color: rgb(0, 235, 0);
+ font-weight: 630;
+  text-align: center;
+}
+.headingeco{
+  margin-top: 20px;
+}
+.ecohealth{
+  text-align: left;
+  color: rgba(87, 233, 243, 0.8);
+  font-weight: 500;
+}
+.defineeco{
+  margin-top: 20px;
+}
+.defineecohealth{
+ margin-top: 60px;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  margin-left: 10px;
+  text-align: left;
+}
+.hcimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.headingeco1{
+  margin-top: 80px;
+}
+.ecohealth1{
+  text-align: right;
+  color: rgb(0, 235, 0);
+  font-weight: 500;
+  margin-right: 70px;
+}
+.defineeco1{
+  margin-top: 20px;
+}
+.defineecohealth1{
+  margin-top: 60px;
+   font-size: 18px;
+   color: rgba(254, 255, 254, 0.8);
+   margin-right: 10px;
+   text-align: right;
+}
+.cropimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.line6{
+  margin-top: 80px;
+}
+.horizantle-line6{
+  background-color:rgba(87, 233, 243, 0.8);
+  height: 4px;
+  margin-left:300px;
+  border-radius: 20px;
+}
+.banner6{
+  margin-top: 50px;
+}
+.effect6h1{
+  color: rgb(0, 235, 0);
+ font-weight: 630;
+  text-align: center;
+}
+.headingsoc{
+  margin-top: 20px;
+}
+.sochealth{
+  text-align: left;
+  color: rgba(87, 233, 243, 0.8);
+  font-weight: 500;
+}
+.definesoc{
+  margin-top: 20px;
+}
+.definesochealth{
+ margin-top: 60px;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  margin-left: 10px;
+  text-align: left;
+}
+.quaimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.headingsoc1{
+  margin-top: 80px;
+}
+.sochealth1{
+  text-align: right;
+  color: rgb(0, 235, 0);
+  font-weight: 500;
+  margin-right: 70px;
+}
+.definesoc1{
+  margin-top: 20px;
+}
+.definesochealth1{
+  margin-top: 60px;
+   font-size: 18px;
+   color: rgba(254, 255, 254, 0.8);
+   margin-right: 10px;
+   text-align: right;
+}
+.envimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.line7{
+  margin-top: 80px;
+}
+.horizantle-line7{
+  background-color:rgba(87, 233, 243, 0.8);
+  height: 4px;
+  margin-left:300px;
+  border-radius: 20px;
+}
+.banner7{
+  margin-top: 50px;
+}
+.effect7h1{
+  color: rgb(0, 235, 0);
+ font-weight: 630;
+  text-align: center;
+}
+.headingozo{
+  margin-top: 40px;
+}
+.ozohealth{
+  text-align: left;
+  color: rgba(87, 233, 243, 0.8);
+  font-weight: 500;
+}
+.defineozo{
+  margin-top: 20px;
+}
+.defineozohealth{
+ margin-top: 60px;
+  font-size: 18px;
+  color: rgba(254, 255, 254, 0.8);
+  margin-left: 10px;
+  text-align: left;
+}
+.ozoimg{
+  height: 300px;
+  width: 100%;
+  border-radius: 20px;
+}
+.stayprotectednawal{
+  margin-top: 250px;
+
+  
+}
+
+.effectn1{
+  color: rgba(87, 233, 243, 0.8);
+ font-weight: 650;
+  margin-left: 230px;
+}
+.lineN1{
+  margin-top: 10px;
+}
+.horizantle-lineN1{
+  background-color: rgb(0, 235, 0);
+  height: 4px;
+  margin-left:330px;
+ 
+  border-radius: 20px;
+}
+.learnplease{
+  margin-top: 100px;
+
+  
+}
+
+.effectn1h1{
+ color:  rgb(254, 255, 254);
+ font-weight: 650;
+ margin-top: 150px;
+ margin-left: 100px;
+}
+.preview{
+  margin-left: 10px;
+  
+  height: 500px;
+}
+.intro{
+  margin-top: 70px;
+}
+.introduction{
+  font-weight: 600;
+  text-align: left;
+
+  color: rgb(254, 255, 254);
+}
+.role{
+
+}
+.roleprev{
+  margin-top: 50px;
+  font-size: 20px;
+  color: rgb(254, 255, 254);
+}
+.previmg{
+  height: 400px;
+  margin-left: 50px;
+  
+}
+.learnplease1{
+  margin-top: 1px;
+
+  
+}
+
+.effectn2h1{
+  color: rgba(87, 233, 243, 0.8);
+ font-weight: 650;
+  margin-left: 10px;
+  text-align: center;
+  word-spacing: 20px;
+}
+.lineN2{
+  margin-top: 10px;
+}
+.horizantle-lineN2{
+  background-color: rgb(0, 235, 0);
+  height: 4px;
+  margin-left:430px;
+ 
+  border-radius: 20px;
+}
+.headingways{
+  margin-top: 40px;
+}
+.transisimg{
+  height: 350px;
+}
+.headp{
+  color: rgb(254, 255, 254);
+  font-size: 20px;
+  font-weight: 400;
+}
+.headp1{
+  color: rgb(254, 255, 254 );
+  font-size: 20px;
+  font-weight: 400;
+}
+.headway{
+  font-weight: 610;
+  color: rgb(0, 255, 42);
+}
+.headspan{
+  padding: 5px;  
+  font-weight: 900; 
+}
+.headingways1{
+  margin-top: 50px;
+}
+.emmiimg{
+  height: 350px;
+  width: 100%;
+}
+.headps{
+  color: rgb(254, 255, 254);
+  font-size: 20px;
+  font-weight: 400;
+}
+.headps1{
+  color: rgb(254, 255, 254 );
+  font-size: 20px;
+  font-weight: 400;
+}
+.headway1{
+  font-weight: 610;
+  color: rgb(0, 255, 42);
+}
+.headingways2{
+  margin-top: 50px;
+}
+.agrimg{
+  height: 350px;
+  width: 100%;
+}
+.headpa{
+  color: rgb(254, 255, 254);
+  font-size: 20px;
+  font-weight: 400;
+}
+.headpa1{
+  color: rgb(254, 255, 254 );
+  font-size: 20px;
+  font-weight: 400;
+}
+.headway2{
+  font-weight: 610;
+  color: rgb(0, 255, 42);
+}
+.headingways3{
+  margin-top: 50px;
+}
+.forimg{
+  height: 350px;
+  width: 100%;
+}
+.headpr{
+  color: rgb(254, 255, 254);
+  font-size: 20px;
+  font-weight: 400;
+}
+.headpr1{
+  color: rgb(254, 255, 254 );
+  font-size: 20px;
+  font-weight: 400;
+}
+.headway3{
+  font-weight: 610;
+  color: rgb(0, 255, 42);
+}
+.headingways4{
+  margin-top: 50px;
+}
+.wasimg{
+  height: 350px;
+  width: 100%;
+}
+.headpw{
+  color: rgb(254, 255, 254);
+  font-size: 20px;
+  font-weight: 400;
+}
+.headpw1{
+  color: rgb(254, 255, 254 );
+  font-size: 20px;
+  font-weight: 400;
+}
+.headway4{
+  font-weight: 610;
+  color: rgb(0, 255, 42);
+}
+.headingways5{
+  margin-top: 50px;
+}
+.eneimg{
+  height: 350px;
+  width: 100%;
+}
+.headpe{
+  color: rgb(254, 255, 254);
+  font-size: 20px;
+  font-weight: 400;
+}
+.headpe1{
+  color: rgb(254, 255, 254 );
+  font-size: 20px;
+  font-weight: 400;
+}
+.headway5{
+  font-weight: 610;
+  color: rgb(0, 255, 42);
+}
+.cpy-N{
+  text-align: center;
+  color: white;
+  margin-top: 50px;
+  font-size: 12px;
+}
